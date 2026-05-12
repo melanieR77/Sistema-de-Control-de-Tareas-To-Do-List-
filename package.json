@@ -1,0 +1,14 @@
+{
+  "name": "ejercicio-enums-interfaces",
+  "version": "1.0.0",
+  "description": "Ejercicio: Enums, Interfaces y Propiedades Opcionales",
+  "scripts": {
+    "dev": "tsx ejercicio.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "tsx": "^4.11.0",
+    "@types/node": "^20.12.0"
+  }
+}
